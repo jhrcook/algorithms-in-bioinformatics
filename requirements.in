@@ -1,0 +1,5 @@
+typer
+loguru
+ruff
+mypy
+pydantic
