@@ -27,5 +27,13 @@ B="ACCGCGTTGCAGATGTCCTTAAAAAATGCGA"
 # B: ACCGCGT-TGCAGATGTCCTTAAAAAATGCGA
 
 ./scripts/ch2_sequence-similarity.py local-alignment $A $B
-# TODO
+# Alignment score: 35
+# A: GCGTGTGCAGA-GT-CTT-TAAAATGC
+# B: GCGT-TGCAGATGTCCTTAAAAAATGC
+
+# Strongly disfavor mismatches:
+./scripts/ch2_sequence-similarity.py local-alignment $A $B --mismatch -500000
+# Alignment score: 32
+# A: GCGTGTGCAGA-GT-CTT--TAAAATGC
+# B: GCGT-TGCAGATGTCCTTAA-AAAATGC
 ```
